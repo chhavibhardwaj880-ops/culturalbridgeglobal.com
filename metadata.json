@@ -1,0 +1,6 @@
+{
+  "name": "Cultural Bridge Global",
+  "description": "India × United Kingdom traditional clothing, jewellery, and wedding gifting e-commerce storefront with order enquiries and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
